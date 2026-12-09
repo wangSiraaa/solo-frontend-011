@@ -1,0 +1,30 @@
+[
+  {
+    "receiptId": "rcp-1796820868638-i92ci5",
+    "at": "2026-12-09T12:54:28.638Z",
+    "sessionId": "sess-1796820866730-22cvt6",
+    "segmentId": "seg-001",
+    "version": 1,
+    "cueId": "seg-001-v1-c003",
+    "seq": 3,
+    "start": 6.217,
+    "end": 7.967,
+    "text": "【修订 1796820708663】第 4 句的新校对措辞，与旧引用条不同。",
+    "audioUrl": "/audio/seg-001-v1.wav",
+    "audioClock": 6.416394
+  },
+  {
+    "receiptId": "rcp-1796820872697-hkzhzj",
+    "at": "2026-12-09T12:54:32.697Z",
+    "sessionId": "sess-1796820866730-22cvt6",
+    "segmentId": "seg-001",
+    "version": 1,
+    "cueId": "seg-001-v1-c003",
+    "seq": 3,
+    "start": 6.217,
+    "end": 7.967,
+    "text": "【修订 1796820868660】第 4 句的新校对措辞，与旧引用条不同。",
+    "audioUrl": "/audio/seg-001-v1.wav",
+    "audioClock": 6.217
+  }
+]

@@ -1,0 +1,1184 @@
+{
+ "generatedAt": "2026-12-09T12:17:42.356Z",
+ "sampleRate": 16000,
+ "segments": [
+  {
+   "id": "seg-000",
+   "title": "口述片段 1：码头工人排班",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 163.46,
+     "cueCount": 90,
+     "audioUrl": "/audio/seg-000-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 167.11,
+     "cueCount": 90,
+     "audioUrl": "/audio/seg-000-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-001",
+   "title": "口述片段 2：老街布店兴衰",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 153.99,
+     "cueCount": 90,
+     "audioUrl": "/audio/seg-001-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 158.18,
+     "cueCount": 90,
+     "audioUrl": "/audio/seg-001-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-002",
+   "title": "口述片段 3：公社广播站",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 111.19,
+     "cueCount": 46,
+     "audioUrl": "/audio/seg-002-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 75.76,
+     "cueCount": 31,
+     "audioUrl": "/audio/seg-002-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-003",
+   "title": "口述片段 4：知青返城",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 99.21,
+     "cueCount": 41,
+     "audioUrl": "/audio/seg-003-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 32.2,
+     "cueCount": 13,
+     "audioUrl": "/audio/seg-003-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-004",
+   "title": "口述片段 5：渔业合作社",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 126.61,
+     "cueCount": 50,
+     "audioUrl": "/audio/seg-004-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 123.04,
+     "cueCount": 50,
+     "audioUrl": "/audio/seg-004-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-005",
+   "title": "口述片段 6：县城电影院",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 80.91,
+     "cueCount": 35,
+     "audioUrl": "/audio/seg-005-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 40.03,
+     "cueCount": 16,
+     "audioUrl": "/audio/seg-005-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-006",
+   "title": "口述片段 7：供销社票证",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 116.71,
+     "cueCount": 49,
+     "audioUrl": "/audio/seg-006-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 44.46,
+     "cueCount": 18,
+     "audioUrl": "/audio/seg-006-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-007",
+   "title": "口述片段 8：民办教师",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 117.82,
+     "cueCount": 49,
+     "audioUrl": "/audio/seg-007-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 71.31,
+     "cueCount": 28,
+     "audioUrl": "/audio/seg-007-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-008",
+   "title": "口述片段 9：围垦工程",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 79.47,
+     "cueCount": 32,
+     "audioUrl": "/audio/seg-008-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 49.9,
+     "cueCount": 21,
+     "audioUrl": "/audio/seg-008-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-009",
+   "title": "口述片段 10：巷弄裁缝铺",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 103.37,
+     "cueCount": 40,
+     "audioUrl": "/audio/seg-009-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 98.54,
+     "cueCount": 39,
+     "audioUrl": "/audio/seg-009-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-010",
+   "title": "口述片段 11：轮渡夜航",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 46.22,
+     "cueCount": 18,
+     "audioUrl": "/audio/seg-010-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 38.67,
+     "cueCount": 16,
+     "audioUrl": "/audio/seg-010-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-011",
+   "title": "口述片段 12：农具厂改制",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 100.57,
+     "cueCount": 42,
+     "audioUrl": "/audio/seg-011-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 111.58,
+     "cueCount": 47,
+     "audioUrl": "/audio/seg-011-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-012",
+   "title": "口述片段 13：茶市行情",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 69.58,
+     "cueCount": 30,
+     "audioUrl": "/audio/seg-012-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 107.11,
+     "cueCount": 47,
+     "audioUrl": "/audio/seg-012-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-013",
+   "title": "口述片段 14：林场伐木",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 37.13,
+     "cueCount": 17,
+     "audioUrl": "/audio/seg-013-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 43.03,
+     "cueCount": 18,
+     "audioUrl": "/audio/seg-013-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-014",
+   "title": "口述片段 15：居委会调解",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 75.15,
+     "cueCount": 32,
+     "audioUrl": "/audio/seg-014-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 101.15,
+     "cueCount": 38,
+     "audioUrl": "/audio/seg-014-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-015",
+   "title": "口述片段 16：码头工人排班",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 96.27,
+     "cueCount": 39,
+     "audioUrl": "/audio/seg-015-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 29.39,
+     "cueCount": 12,
+     "audioUrl": "/audio/seg-015-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-016",
+   "title": "口述片段 17：老街布店兴衰",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 95.28,
+     "cueCount": 41,
+     "audioUrl": "/audio/seg-016-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 74.12,
+     "cueCount": 29,
+     "audioUrl": "/audio/seg-016-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-017",
+   "title": "口述片段 18：公社广播站",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 60.53,
+     "cueCount": 24,
+     "audioUrl": "/audio/seg-017-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 40.32,
+     "cueCount": 16,
+     "audioUrl": "/audio/seg-017-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-018",
+   "title": "口述片段 19：知青返城",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 30.97,
+     "cueCount": 12,
+     "audioUrl": "/audio/seg-018-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 109.07,
+     "cueCount": 44,
+     "audioUrl": "/audio/seg-018-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-019",
+   "title": "口述片段 20：渔业合作社",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 36.77,
+     "cueCount": 15,
+     "audioUrl": "/audio/seg-019-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 84.93,
+     "cueCount": 34,
+     "audioUrl": "/audio/seg-019-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-020",
+   "title": "口述片段 21：县城电影院",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 120.98,
+     "cueCount": 47,
+     "audioUrl": "/audio/seg-020-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 68.96,
+     "cueCount": 28,
+     "audioUrl": "/audio/seg-020-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-021",
+   "title": "口述片段 22：供销社票证",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 82.03,
+     "cueCount": 32,
+     "audioUrl": "/audio/seg-021-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 85.15,
+     "cueCount": 36,
+     "audioUrl": "/audio/seg-021-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-022",
+   "title": "口述片段 23：民办教师",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 111.3,
+     "cueCount": 43,
+     "audioUrl": "/audio/seg-022-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 46.27,
+     "cueCount": 21,
+     "audioUrl": "/audio/seg-022-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-023",
+   "title": "口述片段 24：围垦工程",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 76.06,
+     "cueCount": 30,
+     "audioUrl": "/audio/seg-023-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 116.94,
+     "cueCount": 49,
+     "audioUrl": "/audio/seg-023-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-024",
+   "title": "口述片段 25：巷弄裁缝铺",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 103.31,
+     "cueCount": 43,
+     "audioUrl": "/audio/seg-024-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 91.32,
+     "cueCount": 37,
+     "audioUrl": "/audio/seg-024-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-025",
+   "title": "口述片段 26：轮渡夜航",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 102.63,
+     "cueCount": 41,
+     "audioUrl": "/audio/seg-025-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 49.04,
+     "cueCount": 20,
+     "audioUrl": "/audio/seg-025-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-026",
+   "title": "口述片段 27：农具厂改制",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 32.56,
+     "cueCount": 13,
+     "audioUrl": "/audio/seg-026-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 60.68,
+     "cueCount": 24,
+     "audioUrl": "/audio/seg-026-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-027",
+   "title": "口述片段 28：茶市行情",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 123.33,
+     "cueCount": 48,
+     "audioUrl": "/audio/seg-027-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 52.33,
+     "cueCount": 20,
+     "audioUrl": "/audio/seg-027-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-028",
+   "title": "口述片段 29：林场伐木",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 102.05,
+     "cueCount": 41,
+     "audioUrl": "/audio/seg-028-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 111.75,
+     "cueCount": 45,
+     "audioUrl": "/audio/seg-028-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-029",
+   "title": "口述片段 30：居委会调解",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 123.51,
+     "cueCount": 49,
+     "audioUrl": "/audio/seg-029-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 33.75,
+     "cueCount": 13,
+     "audioUrl": "/audio/seg-029-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-030",
+   "title": "口述片段 31：码头工人排班",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 86.85,
+     "cueCount": 36,
+     "audioUrl": "/audio/seg-030-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 68.77,
+     "cueCount": 28,
+     "audioUrl": "/audio/seg-030-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-031",
+   "title": "口述片段 32：老街布店兴衰",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 91.4,
+     "cueCount": 38,
+     "audioUrl": "/audio/seg-031-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 44.44,
+     "cueCount": 18,
+     "audioUrl": "/audio/seg-031-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-032",
+   "title": "口述片段 33：公社广播站",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 64.44,
+     "cueCount": 26,
+     "audioUrl": "/audio/seg-032-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 37.22,
+     "cueCount": 14,
+     "audioUrl": "/audio/seg-032-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-033",
+   "title": "口述片段 34：知青返城",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 125,
+     "cueCount": 49,
+     "audioUrl": "/audio/seg-033-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 49.9,
+     "cueCount": 19,
+     "audioUrl": "/audio/seg-033-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-034",
+   "title": "口述片段 35：渔业合作社",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 87.94,
+     "cueCount": 34,
+     "audioUrl": "/audio/seg-034-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 112.79,
+     "cueCount": 46,
+     "audioUrl": "/audio/seg-034-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-035",
+   "title": "口述片段 36：县城电影院",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 64.95,
+     "cueCount": 27,
+     "audioUrl": "/audio/seg-035-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 90.54,
+     "cueCount": 37,
+     "audioUrl": "/audio/seg-035-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-036",
+   "title": "口述片段 37：供销社票证",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 85.88,
+     "cueCount": 35,
+     "audioUrl": "/audio/seg-036-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 98.19,
+     "cueCount": 39,
+     "audioUrl": "/audio/seg-036-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-037",
+   "title": "口述片段 38：民办教师",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 53.61,
+     "cueCount": 22,
+     "audioUrl": "/audio/seg-037-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 100.47,
+     "cueCount": 40,
+     "audioUrl": "/audio/seg-037-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-038",
+   "title": "口述片段 39：围垦工程",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 52.59,
+     "cueCount": 21,
+     "audioUrl": "/audio/seg-038-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 77.89,
+     "cueCount": 33,
+     "audioUrl": "/audio/seg-038-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-039",
+   "title": "口述片段 40：巷弄裁缝铺",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 85.3,
+     "cueCount": 34,
+     "audioUrl": "/audio/seg-039-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 104.37,
+     "cueCount": 42,
+     "audioUrl": "/audio/seg-039-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-040",
+   "title": "口述片段 41：轮渡夜航",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 36.05,
+     "cueCount": 14,
+     "audioUrl": "/audio/seg-040-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 88.72,
+     "cueCount": 35,
+     "audioUrl": "/audio/seg-040-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-041",
+   "title": "口述片段 42：农具厂改制",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 64.14,
+     "cueCount": 25,
+     "audioUrl": "/audio/seg-041-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 91.35,
+     "cueCount": 38,
+     "audioUrl": "/audio/seg-041-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-042",
+   "title": "口述片段 43：茶市行情",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 108.25,
+     "cueCount": 45,
+     "audioUrl": "/audio/seg-042-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 86.38,
+     "cueCount": 35,
+     "audioUrl": "/audio/seg-042-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-043",
+   "title": "口述片段 44：林场伐木",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 55.93,
+     "cueCount": 23,
+     "audioUrl": "/audio/seg-043-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 122.07,
+     "cueCount": 48,
+     "audioUrl": "/audio/seg-043-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-044",
+   "title": "口述片段 45：居委会调解",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 34.32,
+     "cueCount": 14,
+     "audioUrl": "/audio/seg-044-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 87.13,
+     "cueCount": 34,
+     "audioUrl": "/audio/seg-044-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-045",
+   "title": "口述片段 46：码头工人排班",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 59.57,
+     "cueCount": 23,
+     "audioUrl": "/audio/seg-045-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 106.79,
+     "cueCount": 44,
+     "audioUrl": "/audio/seg-045-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-046",
+   "title": "口述片段 47：老街布店兴衰",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 69.08,
+     "cueCount": 28,
+     "audioUrl": "/audio/seg-046-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 102.09,
+     "cueCount": 44,
+     "audioUrl": "/audio/seg-046-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-047",
+   "title": "口述片段 48：公社广播站",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 32.96,
+     "cueCount": 13,
+     "audioUrl": "/audio/seg-047-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 59.54,
+     "cueCount": 24,
+     "audioUrl": "/audio/seg-047-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-048",
+   "title": "口述片段 49：知青返城",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 40.87,
+     "cueCount": 16,
+     "audioUrl": "/audio/seg-048-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 28.98,
+     "cueCount": 12,
+     "audioUrl": "/audio/seg-048-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-049",
+   "title": "口述片段 50：渔业合作社",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 78.94,
+     "cueCount": 33,
+     "audioUrl": "/audio/seg-049-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 40.82,
+     "cueCount": 17,
+     "audioUrl": "/audio/seg-049-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-050",
+   "title": "口述片段 51：县城电影院",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 93.52,
+     "cueCount": 37,
+     "audioUrl": "/audio/seg-050-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 93.31,
+     "cueCount": 40,
+     "audioUrl": "/audio/seg-050-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-051",
+   "title": "口述片段 52：供销社票证",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 40.81,
+     "cueCount": 17,
+     "audioUrl": "/audio/seg-051-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 35.88,
+     "cueCount": 14,
+     "audioUrl": "/audio/seg-051-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-052",
+   "title": "口述片段 53：民办教师",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 64.66,
+     "cueCount": 26,
+     "audioUrl": "/audio/seg-052-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 38.94,
+     "cueCount": 15,
+     "audioUrl": "/audio/seg-052-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-053",
+   "title": "口述片段 54：围垦工程",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 101.09,
+     "cueCount": 42,
+     "audioUrl": "/audio/seg-053-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 106.36,
+     "cueCount": 41,
+     "audioUrl": "/audio/seg-053-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-054",
+   "title": "口述片段 55：巷弄裁缝铺",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 68.95,
+     "cueCount": 27,
+     "audioUrl": "/audio/seg-054-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 86.25,
+     "cueCount": 36,
+     "audioUrl": "/audio/seg-054-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-055",
+   "title": "口述片段 56：轮渡夜航",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 68.39,
+     "cueCount": 28,
+     "audioUrl": "/audio/seg-055-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 103.88,
+     "cueCount": 40,
+     "audioUrl": "/audio/seg-055-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-056",
+   "title": "口述片段 57：农具厂改制",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 52.25,
+     "cueCount": 23,
+     "audioUrl": "/audio/seg-056-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 70.27,
+     "cueCount": 28,
+     "audioUrl": "/audio/seg-056-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-057",
+   "title": "口述片段 58：茶市行情",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 32.49,
+     "cueCount": 12,
+     "audioUrl": "/audio/seg-057-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 107.4,
+     "cueCount": 44,
+     "audioUrl": "/audio/seg-057-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-058",
+   "title": "口述片段 59：林场伐木",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 47.69,
+     "cueCount": 18,
+     "audioUrl": "/audio/seg-058-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 77.38,
+     "cueCount": 31,
+     "audioUrl": "/audio/seg-058-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-059",
+   "title": "口述片段 60：居委会调解",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 53.3,
+     "cueCount": 21,
+     "audioUrl": "/audio/seg-059-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 86.11,
+     "cueCount": 35,
+     "audioUrl": "/audio/seg-059-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-060",
+   "title": "口述片段 61：码头工人排班",
+   "unplayable": true,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 52.9,
+     "cueCount": 21,
+     "audioUrl": "/audio/seg-060-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 115.79,
+     "cueCount": 47,
+     "audioUrl": "/audio/seg-060-v2.wav"
+    }
+   ]
+  },
+  {
+   "id": "seg-061",
+   "title": "口述片段 62：老街布店兴衰",
+   "unplayable": false,
+   "versions": [
+    {
+     "version": 1,
+     "duration": 40.82,
+     "cueCount": 17,
+     "audioUrl": "/audio/seg-061-v1.wav"
+    },
+    {
+     "version": 2,
+     "duration": 70.73,
+     "cueCount": 28,
+     "audioUrl": "/audio/seg-061-v2.wav"
+    }
+   ]
+  }
+ ]
+}

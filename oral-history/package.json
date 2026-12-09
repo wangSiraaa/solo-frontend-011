@@ -1,0 +1,15 @@
+{
+  "name": "oral-history",
+  "version": "1.0.0",
+  "private": true,
+  "description": "地方档案馆口述史对听台：真实音频播放、字幕对听、乱序跳转保护、本机签收复听",
+  "scripts": {
+    "generate": "node server/generate-data.js",
+    "start": "node server/index.js",
+    "test:e2e": "node test/e2e.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^23.11.1"
+  }
+}

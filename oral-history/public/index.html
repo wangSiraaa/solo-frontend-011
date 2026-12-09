@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>地方档案馆 · 口述史对听台</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="mark">档</span>
+    <div>
+      <h1>口述史对听台</h1>
+      <p id="session-line">会话建立中…</p>
+    </div>
+  </div>
+  <nav class="tabs">
+    <button type="button" id="tab-catalog" class="tab active">目录</button>
+    <button type="button" id="tab-receipts" class="tab">签收引用条 <span id="receipt-count" class="pill">0</span></button>
+  </nav>
+</header>
+
+<main>
+  <!-- 目录视图 -->
+  <section id="view-catalog" class="view">
+    <div class="catalog-head">
+      <h2>分段音频目录</h2>
+      <p class="hint">访客先浏览目录；点击“打开”进入对听。空闲目录不会拉取任何音频与字幕资源。</p>
+    </div>
+    <div class="catalog-grid" id="catalog-list" aria-live="polite"></div>
+  </section>
+
+  <!-- 对听播放器视图 -->
+  <section id="view-player" class="view hidden">
+    <div class="player-head">
+      <button type="button" id="btn-back" class="btn ghost">← 回到目录</button>
+      <div class="player-title">
+        <h2 id="player-title"></h2>
+        <p id="player-meta"></p>
+      </div>
+      <div class="version-switch" id="version-switch"></div>
+    </div>
+
+    <div id="loading-banner" class="banner loading">载入中，尚未确认选择…</div>
+    <div id="unplayable-banner" class="banner warn hidden">该资料临时不可播：可阅读字幕目录，但声音与签收功能已停用，不会产生签收记录。</div>
+    <div id="receipt-banner" class="banner info hidden"></div>
+
+    <div class="transport" id="transport">
+      <button type="button" id="btn-play" class="btn primary" disabled>▶ 播放</button>
+      <button type="button" id="btn-pause" class="btn" disabled>⏸ 暂停</button>
+      <label class="rate">变速
+        <select id="rate-select" disabled>
+          <option value="0.75">0.75×</option>
+          <option value="1" selected>1.0×</option>
+          <option value="1.25">1.25×</option>
+          <option value="1.5">1.5×</option>
+          <option value="2">2.0×</option>
+        </select>
+      </label>
+      <div class="clock"><span id="clock-now">0.00</span>s / <span id="clock-total">0.00</span>s</div>
+      <button type="button" id="btn-sign" class="btn accent" disabled>签收当前句段</button>
+    </div>
+
+    <div class="progress-wrap">
+      <input type="range" id="progress" min="0" max="1000" value="0" step="1" disabled aria-label="播放进度">
+    </div>
+
+    <audio id="audio" preload="none"></audio>
+
+    <div class="cues-head">
+      <h3>校对字幕（点击任一条目即跳转对听）</h3>
+      <p class="hint" id="cues-summary"></p>
+    </div>
+    <ol id="cue-list" class="cue-list"></ol>
+  </section>
+
+  <!-- 签收引用条视图 -->
+  <section id="view-receipts" class="view hidden">
+    <div class="catalog-head">
+      <h2>签收引用条</h2>
+      <p class="hint">每条引用固化签收当时的版本、句段与字幕原文；修订后旧条仍可复听当时内容。</p>
+    </div>
+    <div id="receipt-list" class="receipt-list"></div>
+  </section>
+</main>
+
+<template id="tpl-catalog-row">
+  <article class="catalog-row">
+    <div class="row-main">
+      <h3 class="row-title"></h3>
+      <p class="row-sub"></p>
+    </div>
+    <div class="row-actions">
+      <button type="button" class="btn open-v1" data-action="open-v1">打开 v1</button>
+      <button type="button" class="btn open-v2" data-action="open-v2">打开 v2 修订版</button>
+      <span class="badge bad hidden" data-role="unplayable">临时不可播</span>
+    </div>
+  </article>
+</template>
+
+<script src="/app.js"></script>
+</body>
+</html>
